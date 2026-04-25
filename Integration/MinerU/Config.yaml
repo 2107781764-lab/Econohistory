@@ -1,0 +1,19 @@
+# MinerU配置文件
+output:
+  format: markdown  # 输出格式：markdown, json, html
+  directory: ./Literature/Parsed/Markdown
+  structured_directory: ./Literature/Parsed/Structured
+
+processing:
+  ocr: true  # 启用OCR识别
+  extract_images: true  # 提取图片
+  extract_tables: true  # 提取表格
+  language: zh  # 主要语言：en, zh
+
+quality:
+  image_dpi: 300  # 图片DPI
+  table_detection_threshold: 0.8  # 表格检测阈值
+
+performance:
+  batch_size: 5  # 批处理大小
+  max_workers: 4  # 最大工作线程数

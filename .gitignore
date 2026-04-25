@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.cache
+
+# 大文件（使用Git LFS）
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.rar
+
+# Obsidian
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache/
+
+# Zotero
+*.sqlite-journal
+*.bak
+
+# MinerU缓存
+cache/mineru/
+
+# 个人笔记（可选择性忽略）
+# Personal_Notes/
