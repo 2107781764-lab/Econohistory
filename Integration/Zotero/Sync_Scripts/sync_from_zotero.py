@@ -7,13 +7,23 @@ import shutil
 from pathlib import Path
 from pyzotero import zotero
 
+import os
+from dotenv import load_dotenv
+
+# 加载环境变量
+load_dotenv()
+
 # Zotero API配置
-LIBRARY_ID = 'YOUR_LIBRARY_ID'
-API_KEY = 'YOUR_API_KEY'
+LIBRARY_ID = os.getenv('ZOTERO_USER_ID')
+API_KEY = os.getenv('ZOTERO_API_KEY')
 LIBRARY_TYPE = 'user'  # 或 'group'
 
 def sync_from_zotero():
     """从Zotero同步文献"""
+    if not LIBRARY_ID or not API_KEY:
+        print("错误: 请在 .env 文件中配置 ZOTERO_USER_ID 和 ZOTERO_API_KEY")
+        return
+
     # 连接Zotero
     zot = zotero.Zotero(LIBRARY_ID, LIBRARY_TYPE, API_KEY)
     
